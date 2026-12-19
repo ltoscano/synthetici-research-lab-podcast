@@ -1,0 +1,18 @@
+name: Rename podcast audio
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename audio file
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -f audio/podcast-synthetici-2026-12-19.mp3 || true
+          git mv audio/podcast-synthetici-2026-12-19-finale.mp3 audio/podcast-synthetici-2026-12-19.mp3
+          ls -l audio/podcast-synthetici-2026-12-19.mp3
+          git commit -m "Rename podcast audio to podcast-synthetici-2026-12-19.mp3"
+          git push
