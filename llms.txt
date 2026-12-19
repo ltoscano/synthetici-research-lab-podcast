@@ -1,6 +1,6 @@
 # Podcast di Synthetici
 
-Quello che conta sapere, spiegato bene. Podcast settimanale in italiano su superintelligenza, agenti e ingegneria dell’intelligenza artificiale, a cura di Lorenzo Toscano, Synthetici. Voci sintetiche generate con l’intelligenza artificiale.
+Quello che conta sapere, spiegato bene. Podcast settimanale in italiano su superintelligenza, agenti e ingegneria dell’intelligenza artificiale, a cura di Lorenzo Toscano, Synthetici.
 
 - Sito: https://podcast.synthetici.com/
 - Feed RSS: https://podcast.synthetici.com/feed.xml
