@@ -5,9 +5,9 @@
 <link>https://podcast.synthetici.com/</link>
 <atom:link href="https://podcast.synthetici.com/feed.xml" rel="self" type="application/rss+xml"/>
 <language>it</language>
-<description>Quello che conta sapere, spiegato bene. Superintelligenza, agenti e ingegneria dell’intelligenza artificiale.</description>
+<description>Quello che conta sapere, spiegato bene. Superintelligenza, agenti e ingegneria dell’intelligenza artificiale. Le voci di questo podcast sono sintetiche.</description>
 <itunes:author>Lorenzo Toscano, Synthetici</itunes:author>
-<itunes:summary>Quello che conta sapere, spiegato bene. Superintelligenza, agenti e ingegneria dell’intelligenza artificiale.</itunes:summary>
+<itunes:summary>Quello che conta sapere, spiegato bene. Superintelligenza, agenti e ingegneria dell’intelligenza artificiale. Le voci di questo podcast sono sintetiche.</itunes:summary>
 <itunes:image href="https://podcast.synthetici.com/cover.jpg"/>
 <image><url>https://podcast.synthetici.com/cover.jpg</url><title>Podcast di Synthetici</title><link>https://podcast.synthetici.com/</link></image>
 <itunes:explicit>false</itunes:explicit>
@@ -22,8 +22,8 @@
 <description>OpenAI e la supervisione umana, UberBench, paper Reprise e From Chatbot to Agent Fleet, libri Evals for AI Engineers e Systems Thinking for Agentic AI. Fonti: https://podcast.synthetici.com/puntate/2026-12-19-fonti.md</description>
 <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
 <guid isPermaLink="false">podcast-synthetici-2026-12-19</guid>
-<enclosure url="https://podcast.synthetici.com/audio/podcast-synthetici-2026-12-19.mp3" length="8575521" type="audio/mpeg"/>
-<itunes:duration>8:56</itunes:duration>
+<enclosure url="https://podcast.synthetici.com/audio/podcast-synthetici-2026-12-19.mp3" length="8518888" type="audio/mpeg"/>
+<itunes:duration>8:52</itunes:duration>
 <itunes:image href="https://podcast.synthetici.com/cover.jpg"/>
 <itunes:explicit>false</itunes:explicit>
 </item>
