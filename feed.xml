@@ -10,7 +10,11 @@
 <itunes:summary>Quello che conta sapere, spiegato bene. Superintelligenza, agenti e ingegneria dell’intelligenza artificiale. Voci sintetiche generate con l’intelligenza artificiale.</itunes:summary>
 <itunes:explicit>false</itunes:explicit>
 <itunes:category text="Technology"/>
-<!-- Email proprietario da inserire prima dell’invio ad Apple Podcasts: usare un indirizzo dedicato, non personale. Elemento itunes:owner omesso finché Lorenzo non lo fornisce. -->
+<managingEditor>lorenzo.toscano@gmail.com (Lorenzo Toscano)</managingEditor>
+<itunes:owner>
+<itunes:name>Lorenzo Toscano</itunes:name>
+<itunes:email>lorenzo.toscano@gmail.com</itunes:email>
+</itunes:owner>
 <item>
 <title>Puntata del 19 dicembre 2026. Decidere, misurare, governare gli agenti</title>
 <description>OpenAI e la supervisione umana, UberBench, paper Reprise e From Chatbot to Agent Fleet, libri Evals for AI Engineers e Systems Thinking for Agentic AI. Voci sintetiche generate con l’intelligenza artificiale. Fonti: https://podcast.synthetici.com/puntate/2026-12-19-fonti.md</description>
