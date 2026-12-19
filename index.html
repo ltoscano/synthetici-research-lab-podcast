@@ -29,11 +29,20 @@
 html[data-theme="dark"]{color-scheme:dark;--bg:#111;--fg:#eee;--mut:#aaa;--card:#1b1b1b;--line:#333;--pill:#1b1b1b}
 body{font-family:Georgia,serif;background:var(--bg);color:var(--fg);margin:0;line-height:1.6}
 main{max-width:760px;margin:0 auto;padding:24px 20px 48px}
-.topbar{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin-bottom:12px;font-family:system-ui,sans-serif}
-.blog-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--pill);color:var(--fg);text-decoration:none;font-size:.95rem;font-weight:600;line-height:1}
+.topbar{display:flex;justify-content:flex-end;align-items:flex-start;gap:14px;margin-bottom:4px;font-family:system-ui,sans-serif}
+.blog-sign{position:relative;display:inline-flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--fg);transform-origin:50% 0;animation:sway 7s ease-in-out infinite}
+.blog-sign .cords{display:flex;justify-content:space-between;width:52px;height:18px}
+.blog-sign .cords i{display:block;width:1px;height:19px;background:var(--mut);opacity:.75}
+.blog-sign .cords i:first-child{transform:rotate(10deg);transform-origin:top}
+.blog-sign .cords i:last-child{transform:rotate(-10deg);transform-origin:top}
+.blog-sign .board{display:inline-flex;align-items:center;gap:6px;padding:7px 16px 8px;border:1px solid var(--line);border-radius:3px;background:var(--card);box-shadow:0 2px 5px rgba(0,0,0,.08);font-family:Georgia,serif;font-size:.98rem;font-weight:600;letter-spacing:.02em;line-height:1}
+.blog-sign:hover .board{border-color:var(--mut)}
+.blog-sign:focus-visible{outline:2px solid var(--fg);outline-offset:3px;border-radius:3px}
+@keyframes sway{0%,100%{transform:rotate(-1.1deg)}50%{transform:rotate(1.1deg)}}
+@media (prefers-reduced-motion:reduce){.blog-sign{animation:none}}
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--pill);color:var(--fg);cursor:pointer}
-.blog-pill:hover,.theme-toggle:hover{border-color:var(--mut)}
-.blog-pill:focus-visible,.theme-toggle:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.theme-toggle:hover{border-color:var(--mut)}
+.theme-toggle:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 .theme-toggle svg{width:19px;height:19px}
 .icon-sun{display:none}
 html[data-theme="dark"] .icon-sun{display:block}
@@ -51,7 +60,7 @@ audio{width:100%}
 </head>
 <body>
 <main>
-<header class="topbar"><a class="blog-pill" href="https://blog.synthetici.com">Blog <span aria-hidden="true">↗</span></a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Passa al tema scuro" title="Tema chiaro o scuro"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5 5l1.8 1.8M17.2 17.2 19 19M19 5l-1.8 1.8M6.8 17.2 5 19"/></svg></button></header>
+<header class="topbar"><a class="blog-sign" href="https://blog.synthetici.com" aria-label="Blog di Synthetici"><span class="cords" aria-hidden="true"><i></i><i></i></span><span class="board">Blog <span aria-hidden="true">↗</span></span></a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Passa al tema scuro" title="Tema chiaro o scuro"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5 5l1.8 1.8M17.2 17.2 19 19M19 5l-1.8 1.8M6.8 17.2 5 19"/></svg></button></header>
 <img class="grafica" src="grafica.jpg" alt="Enso rosso con onda sonora e rete di nodi" width="400">
 <h1>Podcast di Synthetici</h1>
 <p class="firma">Quello che conta sapere, spiegato bene.</p>
