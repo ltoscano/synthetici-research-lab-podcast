@@ -1,0 +1,7 @@
+# Podcast di Synthetici
+
+Quello che conta sapere, spiegato bene. Podcast settimanale in italiano su superintelligenza, agenti e ingegneria dell’intelligenza artificiale, a cura di Lorenzo Toscano, Synthetici. Voci sintetiche generate con l’intelligenza artificiale.
+
+- Sito: https://podcast.synthetici.com/
+- Feed RSS: https://podcast.synthetici.com/feed.xml
+- Puntata del 19 dicembre 2026: decidere, misurare, governare gli agenti. Fonti in puntate/2026-12-19-fonti.md

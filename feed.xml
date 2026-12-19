@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Podcast di Synthetici</title>
+<link>https://podcast.synthetici.com/</link>
+<atom:link href="https://podcast.synthetici.com/feed.xml" rel="self" type="application/rss+xml"/>
+<language>it</language>
+<description>Quello che conta sapere, spiegato bene. Superintelligenza, agenti e ingegneria dell’intelligenza artificiale. Voci sintetiche generate con l’intelligenza artificiale.</description>
+<itunes:author>Lorenzo Toscano, Synthetici</itunes:author>
+<itunes:summary>Quello che conta sapere, spiegato bene. Superintelligenza, agenti e ingegneria dell’intelligenza artificiale. Voci sintetiche generate con l’intelligenza artificiale.</itunes:summary>
+<itunes:explicit>false</itunes:explicit>
+<itunes:category text="Technology"/>
+<!-- Email proprietario da inserire prima dell’invio ad Apple Podcasts: usare un indirizzo dedicato, non personale. Elemento itunes:owner omesso finché Lorenzo non lo fornisce. -->
+<item>
+<title>Puntata del 19 dicembre 2026. Decidere, misurare, governare gli agenti</title>
+<description>OpenAI e la supervisione umana, UberBench, paper Reprise e From Chatbot to Agent Fleet, libri Evals for AI Engineers e Systems Thinking for Agentic AI. Voci sintetiche generate con l’intelligenza artificiale. Fonti: https://podcast.synthetici.com/puntate/2026-12-19-fonti.md</description>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+<guid isPermaLink="false">podcast-synthetici-2026-12-19</guid>
+<enclosure url="https://podcast.synthetici.com/audio/podcast-synthetici-2026-12-19.mp3" length="8523559" type="audio/mpeg"/>
+<itunes:duration>00:08:53</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+</channel>
+</rss>
