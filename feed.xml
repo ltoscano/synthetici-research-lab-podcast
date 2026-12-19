@@ -5,6 +5,8 @@
 <link>https://podcast.synthetici.com/</link>
 <atom:link href="https://podcast.synthetici.com/feed.xml" rel="self" type="application/rss+xml"/>
 <language>it</language>
+<copyright>© 2026 Lorenzo Toscano, Synthetici</copyright>
+<itunes:type>episodic</itunes:type>
 <description>Quello che conta sapere, spiegato bene. Superintelligenza, agenti e ingegneria dell’intelligenza artificiale. Le voci di questo podcast sono sintetiche.</description>
 <itunes:author>Lorenzo Toscano, Synthetici</itunes:author>
 <itunes:summary>Quello che conta sapere, spiegato bene. Superintelligenza, agenti e ingegneria dell’intelligenza artificiale. Le voci di questo podcast sono sintetiche.</itunes:summary>
