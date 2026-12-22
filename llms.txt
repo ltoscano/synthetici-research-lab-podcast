@@ -8,3 +8,4 @@ Quello che conta sapere, spiegato bene. Podcast settimanale in italiano su super
 - Feed RSS: https://podcast.synthetici.com/feed.xml
 - Copertina: https://podcast.synthetici.com/cover.jpg
 - Puntata del 19 dicembre 2026: Decidere, misurare, governare gli agenti, 8 minuti e 52 secondi. Audio https://podcast.synthetici.com/audio/podcast-synthetici-2026-12-19.mp3 Fonti https://podcast.synthetici.com/puntate/2026-12-19-fonti.md
+- Puntata del 23 dicembre 2026: Modelli controllati, lavoro minimo, test che vedono i difetti, 8 minuti e 41 secondi. Audio https://podcast.synthetici.com/audio/podcast-synthetici-2026-12-23.mp3 Fonti https://podcast.synthetici.com/puntate/2026-12-23-fonti.md

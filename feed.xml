@@ -20,6 +20,16 @@
 <itunes:email>lorenzo.toscano@gmail.com</itunes:email>
 </itunes:owner>
 <item>
+<title>Puntata del 23 dicembre 2026. Modelli controllati, lavoro minimo, test che vedono i difetti</title>
+<description>Claude Opus 5.6 e Sonnet 5.6, GPT-Ada tramite OpenAI Voyager, paper Don’t Over-Engineer It e SpecEngineeringBench, libri Building the Agentic Software Factory e Designing Multi-Agent Systems. Fonti: https://podcast.synthetici.com/puntate/2026-12-23-fonti.md</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0100</pubDate>
+<guid isPermaLink="false">podcast-synthetici-2026-12-23</guid>
+<enclosure url="https://podcast.synthetici.com/audio/podcast-synthetici-2026-12-23.mp3" length="8337075" type="audio/mpeg"/>
+<itunes:duration>8:41</itunes:duration>
+<itunes:image href="https://podcast.synthetici.com/cover.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>Puntata del 19 dicembre 2026. Decidere, misurare, governare gli agenti</title>
 <description>OpenAI e la supervisione umana, UberBench, paper Reprise e From Chatbot to Agent Fleet, libri Evals for AI Engineers e Systems Thinking for Agentic AI. Fonti: https://podcast.synthetici.com/puntate/2026-12-19-fonti.md</description>
 <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
